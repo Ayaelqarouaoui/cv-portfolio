@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Aya Elqarouaoui</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; max-width: 900px; margin: auto; padding: 30px; color: #2c3e50; background-color: #f4f7f6; }
+        header { background: #0077b5; color: white; padding: 2rem; border-radius: 10px; text-align: center; margin-bottom: 30px; }
+        h1 { margin: 0; font-size: 2.5rem; }
+        .subtitle { font-size: 1.2rem; opacity: 0.9; }
+        .btn { display: inline-block; background: #e67e22; color: #fff; padding: 12px 20px; text-decoration: none; border-radius: 5px; margin-top: 15px; font-weight: bold; transition: background 0.3s; }
+        .btn:hover { background: #d35400; }
+        section { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-bottom: 25px; }
+        h2 { color: #0077b5; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        .project-card { border-left: 5px solid #e67e22; padding-left: 15px; background: #fffaf5; padding: 15px; border-radius: 4px; }
+        footer { text-align: center; font-size: 0.9rem; color: #7f8c8d; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Aya Elqarouaoui</h1>
+        <p class="subtitle">Étudiante en Data Science & Business Intelligence</p>
+        <p>Spécialisation : <strong>AI (Artificial Intelligence)</strong></p>
+        <a href="CV_Aya_Elqarouaoui.pdf" class="btn" target="_blank">Télécharger mon CV Académique (LaTeX)</a>
+    </header>
+
+    <section>
+        <h2>Identité Numérique</h2>
+        <p>Passionnée par l'Intelligence Artificielle et l'analyse de données, je construis mon expertise à travers des projets concrets et une présence active sur les plateformes communautaires.</p>
+        <ul>
+            <li><strong>Kaggle :</strong> <a href="[TON_LIEN_KAGGLE_ICI]" target="_blank">Consulter mes Notebooks & Datasets</a></li>
+            <li><strong>GitHub :</strong> <a href="https://github.com/[TON_USERNAME_GITHUB]" target="_blank">Mon profil de développeur</a></li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Projet Majeur : AI & Data Analysis</h2>
+        <div class="project-card">
+            <h3>[NOM DE TON MINI-PROJET]</h3>
+            <p><strong>Thématique :</strong> [Choisis : Marketing / Finance / RH / Ventes] [cite: 30]</p>
+            <p>Développement d'une solution d'IA pour répondre à une problématique réelle de business intelligence. [cite: 37]</p>
+            <a href="[LIEN_VERS_TON_REPO_PROJET]" style="color: #e67e22; font-weight: bold;">Lien vers le dépôt GitHub du projet &rarr;</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 - Aya Elqarouaoui - TP 2 : Construction de l'Identité Numérique [cite: 1, 4]</p>
+        <p>Cours : Data Science & Business Intelligence - Intervenant : Bahae Eddine HALIM [cite: 2, 3]</p>
+    </footer>
+
+</body>
+</html>
